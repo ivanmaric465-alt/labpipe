@@ -4,7 +4,7 @@
 # image hash covers: src, default config, methods.yaml, references, agents, templates, docs,
 # AGENTS.md/CLAUDE.md, .claude/.codex/.agents sources, hooks, container/, pyproject.toml), so
 # the lab's own files in a repository never get into the image.
-FROM docker.io/library/python@sha256:a2b82f3c48559aa0a8446d9af49826b6e2b2016f4cd2afabfe6013ec53729170
+FROM docker.io/library/python@sha256:d7b6a37ac99f6b70421289ab39653d5afa3442dbf8da38fe9da1faed005561d8
 # (python:3.14-slim = Debian 13 trixie, Python 3.14.8, multi-arch index digest)
 
 ARG DEBIAN_FRONTEND=noninteractive
